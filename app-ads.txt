@@ -1,0 +1,5 @@
+# Authorized sellers for Looplit (iOS and Android). https://iabtechlab.com/app-ads-txt/
+OWNERDOMAIN=looplit.fun
+
+# Google AdMob
+google.com, pub-2578796502447172, DIRECT, f08c47fec0942fa0
