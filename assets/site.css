@@ -116,6 +116,10 @@ h3 { font-weight: 800; }
 .btn-soon small { color: var(--dim); font-weight: 700; font-size: 13px; }
 .btn svg { width: 20px; height: 20px; flex: none; }
 
+/* Apple's "Download on the App Store" badge: their artwork, unaltered, at least 40px tall, with clear space around it. */
+.store-badge { display: inline-flex; margin: 0 2px; border-radius: 10px; }
+.store-badge img { display: block; height: 54px; width: auto; }
+
 /* ---------------------------------------------------------------- hero */
 
 .hero { padding: 64px 0 40px; }
