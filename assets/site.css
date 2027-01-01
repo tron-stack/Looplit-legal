@@ -119,6 +119,8 @@ h3 { font-weight: 800; }
 /* Apple's "Download on the App Store" badge: their artwork, unaltered, at least 40px tall, with clear space around it. */
 .store-badge { display: inline-flex; margin: 0 2px; border-radius: 10px; }
 .store-badge img { display: block; height: 54px; width: auto; }
+/* Small phones: both badges shrink together (Google Play's must never be smaller than the App Store's), so they stay on one line. */
+@media (max-width: 420px) { .store-badge img { height: 44px; } }
 
 /* ---------------------------------------------------------------- hero */
 
@@ -250,7 +252,7 @@ section { padding: 72px 0; }
   padding: 56px 24px; border-radius: 32px; border: 1px solid var(--line);
   background: radial-gradient(70% 120% at 50% 0%, rgba(94, 230, 255, 0.14), transparent 70%), var(--surface-low);
 }
-.closing img { width: 88px; height: 88px; margin: 0 auto 22px; border-radius: 22px; box-shadow: 0 0 50px rgba(94, 230, 255, 0.25); }
+.closing .card > img { width: 88px; height: 88px; margin: 0 auto 22px; border-radius: 22px; box-shadow: 0 0 50px rgba(94, 230, 255, 0.25); }
 .closing h2 { font-size: clamp(28px, 4vw, 40px); margin-bottom: 12px; }
 .closing p { margin: 0 auto 26px; max-width: 34em; }
 .closing .cta { justify-content: center; }
